@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Override browser defaults that interfere with Tailwind */
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
